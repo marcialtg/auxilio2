@@ -1,0 +1,30 @@
+import { Topic } from './types';
+
+export const TOPICS: Topic[] = [
+  { id: 1, title: "Tema 1: La Constitución Española de 1978", description: "Estructura y contenido. Valores superiores. Título Preliminar. Derechos y libertades fundamentales." },
+  { id: 2, title: "Tema 2: El Tribunal Constitucional", description: "Composición y atribuciones. El recurso de amparo. Conflictos de competencia." },
+  { id: 3, title: "Tema 3: La Corona y Las Cortes Generales", description: "El Rey: funciones. Las Cortes: Congreso y Senado. Composición y funciones. Elaboración de leyes." },
+  { id: 4, title: "Tema 4: El Gobierno y la Administración", description: "El Presidente del Gobierno. El Consejo de Ministros. Organización central y periférica." },
+  { id: 5, title: "Tema 5: Organización Territorial del Estado", description: "Comunidades Autónomas. Estatutos de Autonomía. Administración Local." },
+  { id: 6, title: "Tema 6: La Unión Europea", description: "Instituciones: Consejo, Parlamento, Comisión, Tribunal de Justicia. Eficacia del derecho comunitario." },
+  { id: 7, title: "Tema 7: El Poder Judicial", description: "Consejo General del Poder Judicial. Jurisdicción y competencia. Planta y organización judicial." },
+  { id: 8, title: "Tema 8: Organización de los Tribunales", description: "Tribunal Supremo, Audiencia Nacional, Tribunales Superiores de Justicia, Audiencias Provinciales." },
+  { id: 9, title: "Tema 9: La Carta de Derechos de los Ciudadanos", description: "Atención al ciudadano. Quejas y reclamaciones. El derecho a la asistencia jurídica gratuita." },
+  { id: 10, title: "Tema 10: Modernización de la Oficina Judicial", description: "La Nueva Oficina Judicial. Unidades procesales de apoyo directo. Servicios comunes procesales." },
+  { id: 11, title: "Tema 11: El Letrado de la Administración de Justicia", description: "Funciones y competencias. Ordenación del cuerpo. Responsabilidad." },
+  { id: 12, title: "Tema 12: Cuerpos de Funcionarios", description: "Gestión, Tramitación y Auxilio Judicial. Funciones, ingreso, adquisición y pérdida de la condición." },
+  { id: 13, title: "Tema 13: Libertad Sindical y Derecho de Huelga", description: "Relaciones sindicales en la función pública. Salud laboral y prevención de riesgos." },
+  { id: 14, title: "Tema 14: Los Procedimientos Declarativos Civiles", description: "Juicio Ordinario y Juicio Verbal. Conceptos generales y fases." },
+  { id: 15, title: "Tema 15: Los Procedimientos de Ejecución Civil", description: "Ejecución dineraria y no dineraria. Embargo de bienes." },
+  { id: 16, title: "Tema 16: Procesos Especiales Civiles", description: "Procesos matrimoniales. Monitorio y Cambiario." },
+  { id: 17, title: "Tema 17: Jurisdicción Voluntaria", description: "Actos de conciliación. Disposiciones generales." },
+  { id: 18, title: "Tema 18: Procedimiento Penal (I)", description: "El proceso penal: fases. Sumario, Procedimiento Abreviado. Juicio Rápido." },
+  { id: 19, title: "Tema 19: Procedimiento Penal (II)", description: "Procedimiento ante el Tribunal del Jurado. Tutela judicial de las víctimas." },
+  { id: 20, title: "Tema 20: Procedimiento Contencioso-Administrativo", description: "Recurso contencioso-administrativo. Procedimiento ordinario y abreviado." },
+  { id: 21, title: "Tema 21: Procedimiento Laboral", description: "El proceso laboral. Despido y reclamación de cantidad. Conciliación previa." },
+  { id: 22, title: "Tema 22: Registro Civil", description: "Organización y estructura. Inscripciones de nacimiento, matrimonio y defunción." },
+  { id: 23, title: "Tema 23: Actos de Comunicación", description: "Notificaciones, citaciones, emplazamientos y requerimientos. Formas de practicarlo." },
+  { id: 24, title: "Tema 24: Actos de Ejecución", description: "Diligencias de embargo. Lanzamientos. Remociones y depósitos." },
+  { id: 25, title: "Tema 25: Archivo Judicial y Documentación", description: "Gestión documental. Junta de Expurgo. Archivos judiciales." },
+  { id: 26, title: "Tema 26: Igualdad y Violencia de Género", description: "Ley Orgánica 3/2007 de igualdad. Ley Orgánica 1/2004 de protección contra la violencia de género." }
+];
